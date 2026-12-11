@@ -22,17 +22,21 @@ msgstr "1 फ़ाइल"
 msgid "16 bit"
 msgstr "16 बिट"
 
+#, fuzzy
 msgid "24 bit"
-msgstr ""
+msgstr "24 बिट"
 
+#, fuzzy
 msgid "24 bits/pixel"
-msgstr ""
+msgstr "24 बिट/पिक्सेल"
 
+#, fuzzy
 msgid "32 bit"
-msgstr ""
+msgstr "32 बिट"
 
+#, fuzzy
 msgid "32 bits/pixel"
-msgstr ""
+msgstr "32 बिट/पिक्सेल"
 
 msgid "8 bit"
 msgstr "8 बिट"
@@ -40,26 +44,31 @@ msgstr "8 बिट"
 msgid "About"
 msgstr "के बारे में"
 
+#, fuzzy
 msgid "Absolute"
-msgstr ""
+msgstr "परम"
 
+#, fuzzy
 msgid "Absolute Colorimetric"
-msgstr ""
+msgstr "परम वर्णमिति"
 
+#, fuzzy
 msgid "Accented Edges"
-msgstr ""
+msgstr "उभरे हुए किनारे"
 
 msgid "Accessibility"
 msgstr "ऐक्सेसिबिलिटी"
 
+#, fuzzy
 msgid "Accurate"
-msgstr ""
+msgstr "सटीक"
 
 msgid "Actions"
 msgstr "एक्शन्स"
 
+#, fuzzy
 msgid "Activate Panel"
-msgstr ""
+msgstr "पैनल सक्रिय करें"
 
 msgid "Active"
 msgstr "सक्रिय"
@@ -67,8 +76,9 @@ msgstr "सक्रिय"
 msgid "Actual Size"
 msgstr "वास्तविक आकार"
 
+#, fuzzy
 msgid "Adaptive"
-msgstr ""
+msgstr "अनुकूली"
 
 msgid "Add"
 msgstr "जोड़ें"
@@ -85,11 +95,13 @@ msgstr ""
 msgid "Add to favorites"
 msgstr ""
 
+#, fuzzy
 msgid "Add to Swatches"
-msgstr ""
+msgstr "स्वॉचेस में जोड़ें"
 
+#, fuzzy
 msgid "Adjust"
-msgstr ""
+msgstr "समायोजित करें"
 
 msgid "Adjustments"
 msgstr "समायोजन"
@@ -121,8 +133,9 @@ msgstr ""
 msgid "Align to Selection"
 msgstr ""
 
+#, fuzzy
 msgid "Alignment"
-msgstr ""
+msgstr "संरेखण"
 
 msgid "Alignment:"
 msgstr "संरेखण:"
@@ -130,8 +143,9 @@ msgstr "संरेखण:"
 msgid "All"
 msgstr "सभी"
 
+#, fuzzy
 msgid "All Caps"
-msgstr ""
+msgstr "सभी बड़े अक्षर"
 
 msgid "All Categories"
 msgstr ""
@@ -145,11 +159,13 @@ msgstr "सभी लेयर्स"
 msgid "All pages"
 msgstr "सभी पृष्ठ"
 
+#, fuzzy
 msgid "All Slices"
-msgstr ""
+msgstr "सभी स्लाइस"
 
+#, fuzzy
 msgid "Alpha"
-msgstr ""
+msgstr "अल्फ़ा"
 
 msgid "Alt"
 msgstr ""
@@ -160,8 +176,9 @@ msgstr "हमेशा"
 msgid "Amount"
 msgstr "मात्रा"
 
+#, fuzzy
 msgid "Amount:"
-msgstr ""
+msgstr "मात्रा:"
 
 msgid "Angle"
 msgstr "कोण"
@@ -169,8 +186,9 @@ msgstr "कोण"
 msgid "Angle:"
 msgstr "एंगल:"
 
+#, fuzzy
 msgid "Angular"
-msgstr ""
+msgstr "कोणीय"
 
 msgid "Animation"
 msgstr ""
@@ -178,11 +196,13 @@ msgstr ""
 msgid "Animation effects"
 msgstr "एनिमेशन प्रभाव"
 
+#, fuzzy
 msgid "Anti-Alias"
-msgstr ""
+msgstr "एंटी-अलियास"
 
+#, fuzzy
 msgid "Anti-alias"
-msgstr ""
+msgstr "एंटी-अलियास"
 
 msgid "Any"
 msgstr "कोई भी"
@@ -224,11 +244,13 @@ msgstr "व्यवस्थित करें"
 msgid "Arrow"
 msgstr "तीर"
 
+#, fuzzy
 msgid "Arrows"
-msgstr ""
+msgstr "तीर"
 
+#, fuzzy
 msgid "Artboard"
-msgstr ""
+msgstr "आर्टबोर्ड"
 
 msgid "Artboards"
 msgstr ""
@@ -257,8 +279,9 @@ msgstr ""
 msgid "Assign Profile…"
 msgstr ""
 
+#, fuzzy
 msgid "Audio"
-msgstr ""
+msgstr "ऑडियो"
 
 msgid "Author"
 msgstr "लेखक"
@@ -290,8 +313,9 @@ msgstr ""
 msgid "Available"
 msgstr "उपलब्ध"
 
+#, fuzzy
 msgid "Average"
-msgstr ""
+msgstr "औसत"
 
 msgid "Background"
 msgstr "पृष्ठभूमि"
@@ -311,8 +335,9 @@ msgstr "संतुलन"
 msgid "Bar"
 msgstr ""
 
+#, fuzzy
 msgid "Baseline"
-msgstr ""
+msgstr "आधार रेखा"
 
 msgid "Baseline Shift"
 msgstr ""
@@ -323,8 +348,9 @@ msgstr ""
 msgid "Basic Latin"
 msgstr ""
 
+#, fuzzy
 msgid "Batch"
-msgstr ""
+msgstr "बैच"
 
 msgid "Batch…"
 msgstr ""
